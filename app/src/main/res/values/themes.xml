@@ -1,0 +1,8 @@
+<resources>
+    <!-- Deliberately a plain platform theme, not Theme.Material3.* - this
+         project doesn't depend on com.google.android.material (the XML/
+         View Material Components library), since every screen is built in
+         Compose (see ui/theme/Theme.kt for the actual app theming, which
+         takes over the moment setContent {} runs in MainActivity). -->
+    <style name="Theme.NetworkMonitorCompanion" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
